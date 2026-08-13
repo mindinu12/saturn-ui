@@ -1,0 +1,6 @@
+{
+  "name": "Saturn AI",
+  "description": "Landing page for Saturn AI - The AI employee that lives in Slack and Teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
